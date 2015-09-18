@@ -1,3 +1,4 @@
+```gherkin
 Feature: Arrange a viewing
 	As a buyer or tenant,
 	I want to be able to arrange a viewing.
@@ -9,3 +10,4 @@ Scenario: A buyer or tenant will view a diary based on agent/viewing assistant a
 	And The property for sale's viewings are being managed by the agent
 	When I choose to look at the viewing diary for this property
 	Then The diary will be based on the availability of agent/viewing assistant and seller
+```
